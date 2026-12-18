@@ -1,0 +1,470 @@
+[
+  {
+    "id": "dev_ie_ru_01",
+    "language": "ru",
+    "task": "ie",
+    "group": "standard",
+    "document": "Квитанция мастерской «Штрих» № 0047. Приняли настольную лампу. Заказ на 3 200 руб. оплачен полностью. Забрать можно 6 апреля 2027 года.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "order": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Номер без знака №, сохранить нули"
+        },
+        "item": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Предмет дословно в форме из текста"
+        },
+        "amount": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Стоимость в рублях"
+        },
+        "paid": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Полностью ли оплачен заказ"
+        },
+        "pickup": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Дата выдачи YYYY-MM-DD"
+        }
+      },
+      "required": [
+        "order",
+        "item",
+        "amount",
+        "paid",
+        "pickup"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "dev_ie_ru_02",
+    "language": "ru",
+    "task": "ie",
+    "group": "revision",
+    "document": "Обновление сетки турнира. Матч «Сокол» — «Риф» был назначен на 14 мая 2027 года в 17:00 в зале 1. По просьбе судей игра состоится 15 мая 2027 года в зале 3. Разминка в 16:40, первый свисток в 17:20.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "teams": {
+          "type": "array",
+          "description": "Команды без кавычек в порядке упоминания",
+          "items": {
+            "type": "string"
+          }
+        },
+        "date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Итоговая дата YYYY-MM-DD"
+        },
+        "hall": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Итоговый номер зала"
+        },
+        "warmup": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Начало разминки HH:MM"
+        },
+        "start": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Начало игры HH:MM"
+        }
+      },
+      "required": [
+        "teams",
+        "date",
+        "hall",
+        "warmup",
+        "start"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "dev_ie_ru_03",
+    "language": "ru",
+    "task": "ie",
+    "group": "missing",
+    "document": "Запись из полевого журнала, станция «Коса». За ночь осадков 0 мм. Термометр снят на поверку, температуру не измеряли. Скорость ветра 4 м/с. Наблюдатель не подписался.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "station": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Станция без кавычек"
+        },
+        "rain_mm": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Осадки за ночь в мм"
+        },
+        "temp_c": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Измеренная температура воздуха в градусах Цельсия"
+        },
+        "wind_ms": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Скорость ветра в м/с"
+        },
+        "observer": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Имя наблюдателя"
+        }
+      },
+      "required": [
+        "station",
+        "rain_mm",
+        "temp_c",
+        "wind_ms",
+        "observer"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "dev_ie_ru_04",
+    "language": "ru",
+    "task": "ie",
+    "group": "format",
+    "document": "Накладная П-09. Отгружено 1,25 т бумаги в 50 упаковках. Стоимость партии 72,4 тыс. рублей. Получатель — ООО «Контур».",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Код накладной"
+        },
+        "mass_kg": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Вес партии в килограммах"
+        },
+        "packages": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Число упаковок"
+        },
+        "price": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Стоимость в рублях"
+        },
+        "recipient": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Полное название получателя"
+        }
+      },
+      "required": [
+        "code",
+        "mass_kg",
+        "packages",
+        "price",
+        "recipient"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "dev_ie_en_01",
+    "language": "en",
+    "task": "ie",
+    "group": "standard",
+    "document": "Library slip 00192. Reader: Maya Reed. Title: The Glass Orchard. Due on September 8, 2027. This copy is eligible for renewal.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "slip": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Slip number including leading zeros"
+        },
+        "reader": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Full reader name"
+        },
+        "title": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Book title"
+        },
+        "due": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Due date YYYY-MM-DD"
+        },
+        "renewable": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether this copy can be renewed"
+        }
+      },
+      "required": [
+        "slip",
+        "reader",
+        "title",
+        "due",
+        "renewable"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "dev_ie_en_02",
+    "language": "en",
+    "task": "ie",
+    "group": "revision",
+    "document": "Release note for Atlas. We proposed version 2.8.0 for production. The final rollout used 2.7.4 instead. Deployment started at 9:05 PM UTC on November 3, 2027 and finished at 9:17 PM UTC. No rollback was needed.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "product": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Product name"
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Deployed version string"
+        },
+        "start": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Start time UTC HH:MM"
+        },
+        "finish": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Finish time UTC HH:MM"
+        },
+        "rollback": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether the release was rolled back"
+        }
+      },
+      "required": [
+        "product",
+        "version",
+        "start",
+        "finish",
+        "rollback"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "dev_ie_en_03",
+    "language": "en",
+    "task": "ie",
+    "group": "missing",
+    "document": "Workshop signup: Lin Park selected the ceramics class. The waiting list is empty. No phone number was supplied. The materials fee is explicitly waived. The instructor will be named later.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Participant name"
+        },
+        "class": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Class name only"
+        },
+        "phone": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Participant phone"
+        },
+        "fee_waived": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether the materials fee was waived"
+        },
+        "instructor": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Instructor name"
+        }
+      },
+      "required": [
+        "name",
+        "class",
+        "phone",
+        "fee_waived",
+        "instructor"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "dev_ie_en_04",
+    "language": "en",
+    "task": "ie",
+    "group": "format",
+    "document": "Packing note BX-008. Contents in packing order: lens cap, strap, cleaning cloth. Net weight 0.45 kg. Do not include the sample battery shown in the catalog. No accessories are on back order.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "box": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Box code"
+        },
+        "items": {
+          "type": "array",
+          "description": "Packed items only in packing order",
+          "items": {
+            "type": "string"
+          }
+        },
+        "grams": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Net weight in grams"
+        },
+        "battery_included": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether a battery is packed"
+        },
+        "backorder": {
+          "type": "array",
+          "description": "Accessories on back order",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "box",
+        "items",
+        "grams",
+        "battery_included",
+        "backorder"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "dev_qa_ru_01",
+    "language": "ru",
+    "task": "qa",
+    "group": "explain",
+    "question": "Объясни первокурснику, зачем в Git нужны ветки. Приведи один пример из работы двух программистов. Уложись в три предложения."
+  },
+  {
+    "id": "dev_qa_ru_02",
+    "language": "ru",
+    "task": "qa",
+    "group": "dialogue",
+    "question": "Я опоздаю на встречу минут на двадцать. Напиши за меня одно короткое сообщение другу, извинись и предложи начать без меня."
+  },
+  {
+    "id": "dev_qa_en_01",
+    "language": "en",
+    "task": "qa",
+    "group": "reasoning",
+    "question": "A club buys 3 packs of 8 markers and gives away 5 markers. How many are left? Show the calculation in one line."
+  },
+  {
+    "id": "dev_qa_en_02",
+    "language": "en",
+    "task": "qa",
+    "group": "clarify",
+    "question": "I want to learn a musical instrument. Ask exactly two questions about my circumstances before suggesting any instrument."
+  }
+]

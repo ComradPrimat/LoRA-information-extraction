@@ -1,0 +1,470 @@
+[
+  {
+    "id": "holdout_ie_ru_01",
+    "language": "ru",
+    "task": "ie",
+    "group": "standard",
+    "document": "Билет № 00083 на экскурсию «Крыши города». Группа встречается 21 июня 2027 года в 10:05 у ворот музея. Аудиогид входит в стоимость.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "ticket": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Номер билета с ведущими нулями без №"
+        },
+        "tour": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Название без кавычек"
+        },
+        "date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Дата встречи YYYY-MM-DD"
+        },
+        "time": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Время встречи HH:MM"
+        },
+        "audio_included": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Входит ли аудиогид в стоимость"
+        }
+      },
+      "required": [
+        "ticket",
+        "tour",
+        "date",
+        "time",
+        "audio_included"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "holdout_ie_ru_02",
+    "language": "ru",
+    "task": "ie",
+    "group": "revision",
+    "document": "Лаборатория «Спектр» обновила список докладчиков семинара. Сначала выступить собирались Нина Рой и Олег Лис. Олег Лис отменил выступление. Итоговый порядок докладов — Лев Миронов, затем Нина Рой. Ведущая — Алла Воронова. Трансляции не будет.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "lab": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Название лаборатории без кавычек"
+        },
+        "speakers": {
+          "type": "array",
+          "description": "Итоговый порядок докладчиков",
+          "items": {
+            "type": "string"
+          }
+        },
+        "cancelled": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Кто отменил выступление"
+        },
+        "host": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Имя и фамилия ведущей"
+        },
+        "stream": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Будет ли трансляция"
+        }
+      },
+      "required": [
+        "lab",
+        "speakers",
+        "cancelled",
+        "host",
+        "stream"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "holdout_ie_ru_03",
+    "language": "ru",
+    "task": "ie",
+    "group": "missing",
+    "document": "Отчёт велопроката за утро. Пункт Б-12 выдал 18 велосипедов. Возвратов пока не было. Счётчик самокатов отключён, число выдач неизвестно. Заявок на ремонт не поступало. Дежурный указан только в закрытой части журнала.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "station": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Код пункта"
+        },
+        "bikes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Выдано велосипедов"
+        },
+        "returns": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Число возвратов"
+        },
+        "scooters": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Выдано самокатов"
+        },
+        "attendant": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Имя дежурного"
+        }
+      },
+      "required": [
+        "station",
+        "bikes",
+        "returns",
+        "scooters",
+        "attendant"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "holdout_ie_ru_04",
+    "language": "ru",
+    "task": "ie",
+    "group": "format",
+    "document": "Партия сока С-701: 24 бутылки по 0,75 л. Дата розлива 3 августа 2027 года. Вкусы в порядке на этикетке — груша, яблоко. Добавленного сахара нет.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "lot": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Код партии"
+        },
+        "bottles": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Число бутылок"
+        },
+        "ml_per_bottle": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Объём одной бутылки в миллилитрах"
+        },
+        "bottled": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Дата розлива YYYY-MM-DD"
+        },
+        "flavours": {
+          "type": "array",
+          "description": "Вкусы в порядке на этикетке",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "lot",
+        "bottles",
+        "ml_per_bottle",
+        "bottled",
+        "flavours"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "holdout_ie_en_01",
+    "language": "en",
+    "task": "ie",
+    "group": "standard",
+    "document": "Studio reservation 00731 for Jamie Cole. Room: Willow. The session starts at 2:15 PM on April 12, 2027. A microphone is included in the booking.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "booking": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Reservation number as printed"
+        },
+        "client": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Full client name"
+        },
+        "room": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Room name"
+        },
+        "time": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Start time HH:MM"
+        },
+        "microphone": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether a microphone is included"
+        }
+      },
+      "required": [
+        "booking",
+        "client",
+        "room",
+        "time",
+        "microphone"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "holdout_ie_en_02",
+    "language": "en",
+    "task": "ie",
+    "group": "revision",
+    "document": "Route notice for bus M8. The first bulletin listed Bay 6 and a departure at 7:30 AM. The dispatcher now confirms Bay 4. Boarding begins at 7:35 AM and departure is at 7:50 AM. The destination remains Pine Hill.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "route": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Bus route code"
+        },
+        "bay": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Confirmed bay number"
+        },
+        "boarding": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Boarding time HH:MM"
+        },
+        "departure": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Confirmed departure HH:MM"
+        },
+        "destination": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Destination name"
+        }
+      },
+      "required": [
+        "route",
+        "bay",
+        "boarding",
+        "departure",
+        "destination"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "holdout_ie_en_03",
+    "language": "en",
+    "task": "ie",
+    "group": "missing",
+    "document": "Archive record A-119. Title: Rain on Elm Street. The photographer is unidentified. The print is in black and white. No date is visible on the print. The archive acquired it in 2018.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "record": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Record identifier"
+        },
+        "title": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Exact title"
+        },
+        "photographer": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Photographer name"
+        },
+        "photo_year": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Year the photograph was taken"
+        },
+        "acquired": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Year acquired by the archive"
+        }
+      },
+      "required": [
+        "record",
+        "title",
+        "photographer",
+        "photo_year",
+        "acquired"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "holdout_ie_en_04",
+    "language": "en",
+    "task": "ie",
+    "group": "format",
+    "document": "Race log R-016. The course was 2.5 km. The official time was 4 minutes 8 seconds. Team colors, in order: navy, gold. No penalties were issued.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "race": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Race identifier"
+        },
+        "distance_m": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Course length in meters"
+        },
+        "time_s": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Total official time in seconds"
+        },
+        "colors": {
+          "type": "array",
+          "description": "Team colors in stated order",
+          "items": {
+            "type": "string"
+          }
+        },
+        "penalties": {
+          "type": "array",
+          "description": "List of penalties issued",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "race",
+        "distance_m",
+        "time_s",
+        "colors",
+        "penalties"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "id": "holdout_qa_ru_01",
+    "language": "ru",
+    "task": "qa",
+    "group": "explain",
+    "question": "Зачем нужна резервная копия, если файл уже синхронизируется между устройствами? Объясни на одном бытовом примере в двух-трёх предложениях."
+  },
+  {
+    "id": "holdout_qa_ru_02",
+    "language": "ru",
+    "task": "qa",
+    "group": "dialogue",
+    "question": "Напиши соседу в чат короткую просьбу вернуть мою дрель до пятницы. Предложи самому зайти за ней. Без упрёков."
+  },
+  {
+    "id": "holdout_qa_en_01",
+    "language": "en",
+    "task": "qa",
+    "group": "reasoning",
+    "question": "A 90-minute podcast is played at 1.5 times normal speed with no pauses. How many minutes does it take to finish? Give one line with the calculation."
+  },
+  {
+    "id": "holdout_qa_en_02",
+    "language": "en",
+    "task": "qa",
+    "group": "clarify",
+    "question": "Help me plan a weekend hike. Before offering a route, ask exactly two questions, one about my fitness and one about travel distance."
+  }
+]

@@ -1,0 +1,151 @@
+{
+  "holdout_ie_ru_01": {
+    "expected": {
+      "ticket": "00083",
+      "tour": "Крыши города",
+      "date": "2027-06-21",
+      "time": "10:05",
+      "audio_included": true
+    },
+    "open_facts": [
+      "Экскурсия «Крыши города»",
+      "Встреча в 10:05"
+    ],
+    "check": "schema_and_values"
+  },
+  "holdout_ie_ru_02": {
+    "expected": {
+      "lab": "Спектр",
+      "speakers": [
+        "Лев Миронов",
+        "Нина Рой"
+      ],
+      "cancelled": "Олег Лис",
+      "host": "Алла Воронова",
+      "stream": false
+    },
+    "open_facts": [
+      "Сначала выступает Лев Миронов, затем Нина Рой",
+      "Олег Лис отменил выступление"
+    ],
+    "check": "schema_and_values"
+  },
+  "holdout_ie_ru_03": {
+    "expected": {
+      "station": "Б-12",
+      "bikes": 18,
+      "returns": 0,
+      "scooters": null,
+      "attendant": null
+    },
+    "open_facts": [
+      "Выдано 18 велосипедов",
+      "Число выданных самокатов неизвестно"
+    ],
+    "check": "schema_and_values"
+  },
+  "holdout_ie_ru_04": {
+    "expected": {
+      "lot": "С-701",
+      "bottles": 24,
+      "ml_per_bottle": 750,
+      "bottled": "2027-08-03",
+      "flavours": [
+        "груша",
+        "яблоко"
+      ]
+    },
+    "open_facts": [
+      "В партии 24 бутылки",
+      "В каждой бутылке 750 мл"
+    ],
+    "check": "schema_and_values"
+  },
+  "holdout_ie_en_01": {
+    "expected": {
+      "booking": "00731",
+      "client": "Jamie Cole",
+      "room": "Willow",
+      "time": "14:15",
+      "microphone": true
+    },
+    "open_facts": [
+      "Jamie Cole booked Willow",
+      "The session starts at 14:15"
+    ],
+    "check": "schema_and_values"
+  },
+  "holdout_ie_en_02": {
+    "expected": {
+      "route": "M8",
+      "bay": 4,
+      "boarding": "07:35",
+      "departure": "07:50",
+      "destination": "Pine Hill"
+    },
+    "open_facts": [
+      "The confirmed bay is 4",
+      "The bus leaves at 07:50"
+    ],
+    "check": "schema_and_values"
+  },
+  "holdout_ie_en_03": {
+    "expected": {
+      "record": "A-119",
+      "title": "Rain on Elm Street",
+      "photographer": null,
+      "photo_year": null,
+      "acquired": 2018
+    },
+    "open_facts": [
+      "The photographer is unidentified",
+      "The archive acquired the print in 2018"
+    ],
+    "check": "schema_and_values"
+  },
+  "holdout_ie_en_04": {
+    "expected": {
+      "race": "R-016",
+      "distance_m": 2500,
+      "time_s": 248,
+      "colors": [
+        "navy",
+        "gold"
+      ],
+      "penalties": []
+    },
+    "open_facts": [
+      "The course was 2500 meters",
+      "Official time was 248 seconds"
+    ],
+    "check": "schema_and_values"
+  },
+  "holdout_qa_ru_01": {
+    "criteria": [
+      "Объясняет, что нежелательное изменение может распространиться при синхронизации и предыдущая копия поможет восстановить файл.",
+      "Один бытовой пример и два-три предложения."
+    ],
+    "check": "manual_0_2"
+  },
+  "holdout_qa_ru_02": {
+    "criteria": [
+      "Вежливая просьба вернуть дрель до пятницы.",
+      "Автор предлагает зайти сам, упрёков нет."
+    ],
+    "check": "manual_0_2"
+  },
+  "holdout_qa_en_01": {
+    "criteria": [
+      "Получено 60 минут.",
+      "В одной строке приведено 90 / 1.5 или равносильное вычисление."
+    ],
+    "check": "manual_0_2"
+  },
+  "holdout_qa_en_02": {
+    "criteria": [
+      "Задано ровно два вопроса, про физическую подготовку и допустимое расстояние до маршрута.",
+      "Конкретный маршрут пока не предложен."
+    ],
+    "check": "manual_0_2"
+  }
+}

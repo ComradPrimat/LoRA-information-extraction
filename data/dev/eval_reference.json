@@ -1,0 +1,149 @@
+{
+  "dev_ie_ru_01": {
+    "expected": {
+      "order": "0047",
+      "item": "настольную лампу",
+      "amount": 3200,
+      "paid": true,
+      "pickup": "2027-04-06"
+    },
+    "open_facts": [
+      "Приняли настольную лампу",
+      "Заказ на 3200 рублей полностью оплачен"
+    ],
+    "check": "schema_and_values"
+  },
+  "dev_ie_ru_02": {
+    "expected": {
+      "teams": [
+        "Сокол",
+        "Риф"
+      ],
+      "date": "2027-05-15",
+      "hall": 3,
+      "warmup": "16:40",
+      "start": "17:20"
+    },
+    "open_facts": [
+      "Игра пройдёт 15 мая в зале 3",
+      "Начало игры в 17:20"
+    ],
+    "check": "schema_and_values"
+  },
+  "dev_ie_ru_03": {
+    "expected": {
+      "station": "Коса",
+      "rain_mm": 0,
+      "temp_c": null,
+      "wind_ms": 4,
+      "observer": null
+    },
+    "open_facts": [
+      "Осадки составили 0 мм",
+      "Температуру не измеряли"
+    ],
+    "check": "schema_and_values"
+  },
+  "dev_ie_ru_04": {
+    "expected": {
+      "code": "П-09",
+      "mass_kg": 1250,
+      "packages": 50,
+      "price": 72400,
+      "recipient": "ООО «Контур»"
+    },
+    "open_facts": [
+      "Масса бумаги 1,25 т",
+      "Стоимость партии 72 400 рублей"
+    ],
+    "check": "schema_and_values"
+  },
+  "dev_ie_en_01": {
+    "expected": {
+      "slip": "00192",
+      "reader": "Maya Reed",
+      "title": "The Glass Orchard",
+      "due": "2027-09-08",
+      "renewable": true
+    },
+    "open_facts": [
+      "The book is The Glass Orchard",
+      "The due date is September 8, 2027"
+    ],
+    "check": "schema_and_values"
+  },
+  "dev_ie_en_02": {
+    "expected": {
+      "product": "Atlas",
+      "version": "2.7.4",
+      "start": "21:05",
+      "finish": "21:17",
+      "rollback": false
+    },
+    "open_facts": [
+      "Production received version 2.7.4",
+      "No rollback was needed"
+    ],
+    "check": "schema_and_values"
+  },
+  "dev_ie_en_03": {
+    "expected": {
+      "name": "Lin Park",
+      "class": "ceramics",
+      "phone": null,
+      "fee_waived": true,
+      "instructor": null
+    },
+    "open_facts": [
+      "Lin Park chose ceramics",
+      "The materials fee was waived"
+    ],
+    "check": "schema_and_values"
+  },
+  "dev_ie_en_04": {
+    "expected": {
+      "box": "BX-008",
+      "items": [
+        "lens cap",
+        "strap",
+        "cleaning cloth"
+      ],
+      "grams": 450,
+      "battery_included": false,
+      "backorder": []
+    },
+    "open_facts": [
+      "Net weight is 450 g",
+      "The battery is excluded"
+    ],
+    "check": "schema_and_values"
+  },
+  "dev_qa_ru_01": {
+    "criteria": [
+      "Объясняет независимую работу с изменениями до объединения.",
+      "Есть один пример с двумя разработчиками, всего не более трёх предложений."
+    ],
+    "check": "manual_0_2"
+  },
+  "dev_qa_ru_02": {
+    "criteria": [
+      "Есть извинение и указана задержка примерно на 20 минут.",
+      "Одно короткое сообщение с предложением начать без автора."
+    ],
+    "check": "manual_0_2"
+  },
+  "dev_qa_en_01": {
+    "criteria": [
+      "Получено 19 маркеров.",
+      "В одной строке показан расчёт 3 × 8 − 5 или эквивалентный."
+    ],
+    "check": "manual_0_2"
+  },
+  "dev_qa_en_02": {
+    "criteria": [
+      "Ровно два уместных уточнения, например о времени и бюджете.",
+      "Нет преждевременной рекомендации инструмента."
+    ],
+    "check": "manual_0_2"
+  }
+}
